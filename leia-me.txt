@@ -1,0 +1,20 @@
+NEXORA DESIGN — VERSÃO GRATUITA
+
+Esta versão removeu o plano pago, a tela VIP, o cadastro obrigatório e a integração de cobrança PIX.
+
+Como publicar no Netlify:
+1. Extraia este ZIP.
+2. Abra a pasta nexora-design.
+3. Arraste a pasta para o Netlify (ou conecte o repositório).
+4. O arquivo principal é index.html.
+
+Ferramentas disponíveis nesta versão:
+- Editor com textos, formas e imagens
+- Modelos de post quadrado, story e cartaz
+- Ajuste de posição, tamanho, cor e alinhamento
+- Camadas, duplicar e excluir elementos
+- Salvamento local no navegador
+- Exportação PNG
+
+Observação importante:
+A versão disponibiliza gratuitamente todos os recursos que já estão implementados no editor. Removedor de fundo e geração de artes por IA não foram anunciados como funções prontas, pois exigem integrações externas que ainda não estão implementadas.
